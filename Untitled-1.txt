@@ -1,0 +1,3 @@
+cat > ejemplo.txt
+Los datos crudos son valiosos
+grep -w 'datos'
